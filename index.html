@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIO TITUCS</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="./public/images/ico.ico" type="image/x-icon">
+</head>
+<body>
+    
+
+    <main>
+        <section class="track-container">
+            <h2 id="track-title">Song Title</h2>
+            <img id="track-image" src="" alt="Imagen del Track" class="track-image">
+            <audio id="audio" src="" style="display:none;"></audio>
+            <input type="range" id="progress-bar" min="0" max="100" value="0" aria-label="Barra de progreso de la canción">
+            <div class="track-controls">
+                <button id="prev-btn" aria-label="Canción anterior">👈🏻👈🏻👈🏻</button>
+                <button id="play-pause-btn" aria-label="Reproducir/Pausar">👉🏻</button>
+                <button id="next-btn" aria-label="Siguiente canción">👉🏻👉🏻👉🏻</button>
+            </div>
+            <div class="track-volume">
+                <label for="volume-bar">🦻</label>
+                <input type="range" id="volume-bar" min="0" max="1" step="0.01" value="1" aria-label="Barra de volumen">
+            </div>
+        </section>
+
+        
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
